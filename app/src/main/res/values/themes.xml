@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.SahyadriSamrakshane" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#2E7D32</item>
+        <item name="colorPrimaryVariant">#1B5E20</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#795548</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:colorBackground">#F1F8E9</item>
+        <item name="colorSurface">#F9F6F0</item>
+    </style>
+
+    <style name="Theme.SahyadriSamrakshane" parent="Base.Theme.SahyadriSamrakshane" />
+</resources>
